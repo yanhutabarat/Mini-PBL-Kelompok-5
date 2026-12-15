@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 Safe Download Advisor
 =====================
 
@@ -22,3 +23,5 @@ results.
 Choose **Riwayat Audit** in the main menu to review scans. The append-only
 JSON Lines log is stored at `~/.safe_download_advisor_audit.jsonl` and includes
 the scan time, input, score, status, findings, and reputation-check results.
+=======
+>>>>>>> cb9d760e9a2e1de27ecd1a1b844ee810a786f8d3
