@@ -11,6 +11,13 @@ Run with Python:
 
     py Main.py
 
+Run in Linux with Python:
+
+```bash
+
+py3 Main.py
+
+```
 The program uses only the Python standard library. Set API keys in the API
 settings menu, or use `VIRUSTOTAL_API_KEY` and
 `GOOGLE_SAFE_BROWSING_API_KEY` environment variables.
