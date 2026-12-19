@@ -1,0 +1,42 @@
+
+============================================================
+HASIL AUTOMATED TESTING - SAFE DOWNLOAD ADVISOR
+============================================================
+Waktu       : 2026-12-19T22:14:39+07:00
+Python      : 3.13.15
+Total Test  : 21
+Passed      : 21
+Failed      : 0
+Error       : 0
+Skipped     : 0
+Durasi      : 0.07 detik
+
+DETAIL:
+test_save_get_and_clear_key (test_api_config.ApiConfigTests.test_save_get_and_clear_key) ... ok
+test_logs_url_and_file_analyses_for_history (test_audit_logger.AuditLoggerTests.test_logs_url_and_file_analyses_for_history) ... ok
+test_missing_history_is_empty (test_audit_logger.AuditLoggerTests.test_missing_history_is_empty) ... ok
+test_reports_corrupt_history_instead_of_skipping_it (test_audit_logger.AuditLoggerTests.test_reports_corrupt_history_instead_of_skipping_it) ... ok
+test_hashes_file_and_reports_extension (test_file_analyzer.FileAnalyzerTests.test_hashes_file_and_reports_extension) ... ok
+test_missing_file_raises_error (test_file_analyzer.FileAnalyzerTests.test_missing_file_raises_error) ... ok
+test_unavailable_scan_is_reported_without_adding_detections (test_file_analyzer.FileAnalyzerTests.test_unavailable_scan_is_reported_without_adding_detections) ... ok
+test_records_both_url_and_file_analyses (test_main.MainMenuTests.test_records_both_url_and_file_analyses) ... ok
+test_colors_safe_and_warning_statuses_in_a_terminal (test_status_colors.StatusColorTests.test_colors_safe_and_warning_statuses_in_a_terminal) ... ok
+test_does_not_color_status_when_output_is_not_a_terminal (test_status_colors.StatusColorTests.test_does_not_color_status_when_output_is_not_a_terminal) ... ok
+test_analyzes_domain_without_scheme (test_url_analyzer.UrlAnalysisTests.test_analyzes_domain_without_scheme) ... ok
+test_google_response_must_be_object (test_url_analyzer.UrlAnalysisTests.test_google_response_must_be_object) ... ok
+test_risky_extension_increases_score (test_url_analyzer.UrlAnalysisTests.test_risky_extension_increases_score) ... ok
+test_accepts_valid_https_url (test_url_analyzer.UrlValidationTests.test_accepts_valid_https_url) ... ok
+test_accepts_valid_ipv4_url (test_url_analyzer.UrlValidationTests.test_accepts_valid_ipv4_url) ... ok
+test_normalizes_domain_to_https_url (test_url_analyzer.UrlValidationTests.test_normalizes_domain_to_https_url) ... ok
+test_preserves_explicit_http_url (test_url_analyzer.UrlValidationTests.test_preserves_explicit_http_url) ... ok
+test_rejects_backslash (test_url_analyzer.UrlValidationTests.test_rejects_backslash) ... ok
+test_rejects_credentials (test_url_analyzer.UrlValidationTests.test_rejects_credentials) ... ok
+test_rejects_empty_port (test_url_analyzer.UrlValidationTests.test_rejects_empty_port) ... ok
+test_rejects_invalid_percent_escape (test_url_analyzer.UrlValidationTests.test_rejects_invalid_percent_escape) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.067s
+
+OK
+
+============================================================
